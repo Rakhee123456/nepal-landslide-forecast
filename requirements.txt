@@ -1,0 +1,16 @@
+# core (simulated-data pipeline)
+torch>=2.1
+numpy
+scikit-learn
+pyyaml
+matplotlib
+folium
+requests
+# real-data pipeline
+earthengine-api
+rasterio
+shapely
+pyproj
+scipy
+# optional SMS provider
+# twilio

@@ -1,0 +1,55 @@
+# Nepal Highway Landslide Forecasting — configuration
+seed: 42
+
+# Study area: Narayangadh–Mugling corridor (Trishuli valley). Change for Prithvi / BP Highway.
+region:
+  name: "Narayangadh-Mugling Road"
+  name_ne: "नारायणगढ-मुग्लिन सडक"
+  lat_min: 27.68
+  lat_max: 27.88
+  lon_min: 84.40
+  lon_max: 84.60
+  cell_m: 150            # grid resolution in metres (use 30-100 m with real data)
+
+grid:
+  H: 96
+  W: 96
+
+season:
+  years: 5               # monsoon seasons in the dataset
+  days: 184              # 15 May – 15 Nov
+  train_years: [0, 1, 2]
+  val_years: [3]
+  test_years: [4]
+
+data:
+  path: "data/dataset.npz"
+  seq_len: 14            # days of history the model sees
+  horizon: 3             # predict landslide in the next 3 days (72 h)
+  s1_revisit_days: 12    # Sentinel-1 revisit over Nepal
+
+model:
+  dyn_channels: 3        # rain, S1 VV, S1 VH
+  static_channels: 11    # 10 terrain layers + 72 h forecast rain
+  hidden: 24
+  layers: 1
+
+train:
+  batch_size: 16
+  patch: 32
+  epochs: 12
+  steps_per_epoch: 100
+  lr: 0.002
+  pos_fraction: 0.6      # share of training patches that contain a landslide
+  focal_alpha: 0.75
+  focal_gamma: 2.0
+  checkpoint: "outputs/model.pt"
+
+alerts:
+  # Share of road cell-days flagged at each level (thresholds are tuned on validation data)
+  very_high_top_pct: 1.0
+  high_top_pct: 3.0
+  moderate_top_pct: 8.0
+  segment_km: 1.5
+  provider: "dryrun"     # dryrun | sparrow | twilio
+  subscribers_csv: "subscribers.csv"

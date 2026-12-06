@@ -1,0 +1,82 @@
+{
+  "Rainfall threshold": {
+    "all_cells": {
+      "roc_auc": 0.797,
+      "pr_auc": 0.008,
+      "recall_top3pct": 0.161
+    },
+    "road_corridor": {
+      "roc_auc": 0.789,
+      "pr_auc": 0.036,
+      "recall_top3pct": 0.179
+    }
+  },
+  "Susceptibility map": {
+    "all_cells": {
+      "roc_auc": 0.842,
+      "pr_auc": 0.013,
+      "recall_top3pct": 0.227
+    },
+    "road_corridor": {
+      "roc_auc": 0.767,
+      "pr_auc": 0.024,
+      "recall_top3pct": 0.103
+    }
+  },
+  "Logistic regression": {
+    "all_cells": {
+      "roc_auc": 0.914,
+      "pr_auc": 0.029,
+      "recall_top3pct": 0.402
+    },
+    "road_corridor": {
+      "roc_auc": 0.867,
+      "pr_auc": 0.054,
+      "recall_top3pct": 0.252
+    }
+  },
+  "Gradient boosting": {
+    "all_cells": {
+      "roc_auc": 0.909,
+      "pr_auc": 0.027,
+      "recall_top3pct": 0.393
+    },
+    "road_corridor": {
+      "roc_auc": 0.849,
+      "pr_auc": 0.05,
+      "recall_top3pct": 0.259
+    }
+  },
+  "ConvLSTM (ours)": {
+    "all_cells": {
+      "roc_auc": 0.895,
+      "pr_auc": 0.029,
+      "recall_top3pct": 0.364
+    },
+    "road_corridor": {
+      "roc_auc": 0.856,
+      "pr_auc": 0.057,
+      "recall_top3pct": 0.292
+    }
+  },
+  "Ceiling (true physics)": {
+    "all_cells": {
+      "roc_auc": 0.928,
+      "pr_auc": 0.042,
+      "recall_top3pct": 0.474
+    },
+    "road_corridor": {
+      "roc_auc": 0.888,
+      "pr_auc": 0.072,
+      "recall_top3pct": 0.31
+    }
+  },
+  "_info": {
+    "test_years": [
+      4
+    ],
+    "positives": 3429,
+    "base_rate": 0.0022147042410714285,
+    "note": "Simulated data unless data/dataset.npz was built from real sources"
+  }
+}

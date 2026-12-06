@@ -1,0 +1,15 @@
+Parameters: 63,873
+epoch 1/12  loss 0.0092  val ROC-AUC 0.869  PR-AUC 0.022 (chance 0.0022)  35s
+epoch 2/12  loss 0.0048  val ROC-AUC 0.902  PR-AUC 0.036 (chance 0.0022)  35s
+epoch 3/12  loss 0.0044  val ROC-AUC 0.899  PR-AUC 0.033 (chance 0.0022)  33s
+epoch 4/12  loss 0.0046  val ROC-AUC 0.911  PR-AUC 0.031 (chance 0.0022)  34s
+epoch 5/12  loss 0.0043  val ROC-AUC 0.909  PR-AUC 0.034 (chance 0.0022)  32s
+epoch 6/12  loss 0.0043  val ROC-AUC 0.903  PR-AUC 0.031 (chance 0.0022)  33s
+epoch 7/12  loss 0.0045  val ROC-AUC 0.905  PR-AUC 0.033 (chance 0.0022)  34s
+epoch 8/12  loss 0.0040  val ROC-AUC 0.897  PR-AUC 0.028 (chance 0.0022)  35s
+epoch 9/12  loss 0.0040  val ROC-AUC 0.894  PR-AUC 0.026 (chance 0.0022)  34s
+epoch 10/12  loss 0.0041  val ROC-AUC 0.900  PR-AUC 0.031 (chance 0.0022)  34s
+epoch 11/12  loss 0.0040  val ROC-AUC 0.901  PR-AUC 0.030 (chance 0.0022)  36s
+epoch 12/12  loss 0.0037  val ROC-AUC 0.900  PR-AUC 0.029 (chance 0.0022)  34s
+Alert thresholds: {'VERY HIGH': 0.4483, 'HIGH': 0.3978, 'MODERATE': 0.3426}
+Saved best model (val PR-AUC 0.036) to outputs/model.pt
